@@ -31,3 +31,8 @@ Inteligencia artificial: Modelado de procesos cognitivos.
 
 La recursividad es una herramienta poderosa y versátil que aparece en múltiples disciplinas. Su capacidad para descomponer problemas en versiones más simples de sí mismos la hace fundamental en matemáticas, programación y teoría del lenguaje. Sin embargo, debe usarse con cuidado para evitar problemas de eficiencia.
 
+Bibliografía
+
+.https://ellibrodepython.com/recursividad
+ 
+.https://ccia.ugr.es/~jfv/ed1/c/cdrom/cap6/cap66.htm 
